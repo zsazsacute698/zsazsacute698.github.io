@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>glowbyzsa — Skincare Gen Z Kekinian</title>
+  <meta name="description" content="Glowbyzsa: toko skincare Gen Z vibes pastel. Slider, cart & checkout, quiz, badge produk, dan animasi halus." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#produk">Lewati ke produk</a>
+
+  <header class="nav glass" id="top">
+    <div class="nav-left">
+      <button class="btn icon only" id="menuBtn" aria-label="Buka menu">
+        <span class="i i-menu"></span>
+      </button>
+      <a class="brand brand-logo" href="#top" aria-label="glowbyzsa home">
+        <img src="assets/logo.svg" alt="" width="120" height="30"/>
+      </a>
+      <span class="badge beta">β</span>
+    </div>
+    <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+      <a href="#baru">Baru</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="Cari serum, toner…" aria-label="Cari produk" />
+        <span class="i i-search"></span>
+      </div>
+      <button class="btn icon only" id="themeToggle" aria-label="Ganti tema">
+        <span class="i i-moon"></span>
+      </button>
+      <button class="btn icon only" id="openCart" aria-label="Buka keranjang">
+        <span class="i i-bag"></span>
+        <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="pill">Glowbyzsa • Official</p>
+      <h1>Glow up bareng <span class="brand-accent">glowbyzsa</span></h1>
+      <p class="sub">Skincare minimal, hasil maksimal. Pastel vibes, checkout instan, dan pengalaman belanja yang fun.</p>
+      <div class="cta-row">
+        <a href="#produk" class="btn primary">Belanja Sekarang</a>
+        <button class="btn ghost" id="quizOpen">Skin Quiz 🎯</button>
+      </div>
+      <div class="trust">
+        <span class="i i-spark"></span> <b>20k+</b> happy skin • <b>BPOM</b> ready • <b>Cruelty-free</b>
+      </div>
+    </div>
+  </section>
+
+  <section class="slider-wrap" id="baru" aria-label="Highlight produk">
+    <div class="slider" id="slider" role="region" aria-roledescription="carousel" aria-label="Highlight Glowbyzsa">
+      <button class="slider-nav prev" id="prevSlide" aria-label="Slide sebelumnya">‹</button>
+      <div class="slides" id="slides">
+        <div class="slide">
+          <img src="assets/slide1.svg" alt="Glow Serum — mencerahkan kulit" />
+          <div class="caption glass"><b>Glow Serum</b><span>cerah no ribet</span></div>
+        </div>
+        <div class="slide">
+          <img src="assets/slide2.svg" alt="Hydra Gel — melembapkan ringan" />
+          <div class="caption glass"><b>Hydra Gel</b><span>ringan & dingin</span></div>
+        </div>
+        <div class="slide">
+          <img src="assets/slide3.svg" alt="Daily Sunscreen — SPF 50" />
+          <div class="caption glass"><b>Daily Sunscreen</b><span>no whitecast</span></div>
+        </div>
+      </div>
+      <button class="slider-nav next" id="nextSlide" aria-label="Slide selanjutnya">›</button>
+      <div class="dots" id="dots" role="tablist" aria-label="Indikator slide"></div>
+    </div>
+  </section>
+
+  <section class="filters">
+    <div class="chip-group" role="group" aria-label="Filter kategori">
+      <button class="chip active" data-category="all">Semua</button>
+      <button class="chip" data-category="serum">Serum</button>
+      <button class="chip" data-category="moisturizer">Moisturizer</button>
+      <button class="chip" data-category="cleanser">Cleanser</button>
+      <button class="chip" data-category="sunscreen">Sunscreen</button>
+      <button class="chip" data-category="treatment">Treatment</button>
+      <button class="chip" data-category="body">Body</button>
+      <button class="chip" data-category="lip">Lip</button>
+    </div>
+    <div class="sort">
+      <label for="sortSelect">Urutkan</label>
+      <select id="sortSelect">
+        <option value="popularity">Paling Populer</option>
+        <option value="price-asc">Harga: Rendah → Tinggi</option>
+        <option value="price-desc">Harga: Tinggi → Rendah</option>
+        <option value="name-asc">Nama: A → Z</option>
+      </select>
+    </div>
+  </section>
+
+  <section class="products" id="produk" aria-label="Daftar produk">
+    <!-- Cards injected by JS -->
+  </section>
+
+  <section class="perks" id="tentang">
+    <article class="perk glass">
+      <span class="i i-truck"></span>
+      <div><h3>Gratis Ongkir</h3><p>Untuk pesanan di atas Rp150k — sampai cepat, aman, no drama.</p></div>
+    </article>
+    <article class="perk glass">
+      <span class="i i-shield"></span>
+      <div><h3>Aman & Teruji</h3><p>Formulasi ramah kulit, BPOM, tanpa kekejaman hewan.</p></div>
+    </article>
+    <article class="perk glass">
+      <span class="i i-gift"></span>
+      <div><h3>Bundling Hemat</h3><p>Paket glow hemat untuk kebutuhan harian kamu.</p></div>
+    </article>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>FAQ</h2>
+    <details open>
+      <summary>Apakah cocok untuk kulit sensitif?</summary>
+      <p>Yes! Rata-rata formula kami ringan dan dibuat untuk meminimalkan iritasi. Lakukan patch test dulu ya.</p>
+    </details>
+    <details>
+      <summary>Bagaimana cara belanja?</summary>
+      <p>Pilih produk → tambah ke keranjang → checkout → isi data → selesai! Kamu akan dapat nomor pesanan.</p>
+    </details>
+    <details>
+      <summary>Apakah bisa COD?</summary>
+      <p>Saat ini belum, tapi kami dukung virtual account & e-wallet simulasi pada halaman checkout.</p>
+    </details>
+  </section>
+
+  <footer class="footer">
+    <div class="foot-grid">
+      <div>
+        <div class="logo">glowbyzsa</div>
+        <p>Skincare Gen Z — pastel vibes, hasil nyata.</p>
+      </div>
+      <nav>
+        <h4>Jelajah</h4>
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <form class="newsletter" id="newsletterForm">
+        <h4>Newsletter</h4>
+        <label class="sr-only" for="emailNews">Email</label>
+        <input id="emailNews" type="email" placeholder="email@kamu.com" required />
+        <button class="btn small">Daftar</button>
+        <p class="tiny">Dapatkan diskon & tips skincare!</p>
+      </form>
+    </div>
+    <div class="tiny dim">&copy; <span id="year"></span> glowbyzsa • All love, no toxins 🫶</div>
+  </footer>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Keranjang belanja">
+    <div class="drawer-head">
+      <h3>Keranjang</h3>
+      <button class="btn icon only" id="closeCart" aria-label="Tutup keranjang"><span class="i i-close"></span></button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="row">
+        <input id="voucherInput" type="text" placeholder="Kode voucher (GLOW10 / ZSAFREE)" />
+        <button class="btn ghost" id="applyVoucher">Pakai</button>
+      </div>
+      <div class="row between">
+        <span>Subtotal</span><b id="subtotal">Rp0</b>
+      </div>
+      <button class="btn primary wide" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <dialog id="checkoutModal" class="modal">
+    <form method="dialog" class="checkout-form">
+      <div class="modal-head">
+        <h3>Checkout</h3>
+        <button class="btn icon only" id="closeCheckout" aria-label="Tutup"><span class="i i-close"></span></button>
+      </div>
+      <div class="modal-body">
+        <div class="grid2">
+          <div>
+            <label>Nama Lengkap<input required id="coName" /></label>
+            <label>Email<input required type="email" id="coEmail" /></label>
+            <label>No. HP<input required type="tel" id="coPhone" /></label>
+            <label>Alamat Lengkap<textarea required id="coAddress"></textarea></label>
+          </div>
+          <div>
+            <label>Metode Pembayaran
+              <select id="coPayment">
+                <option>Virtual Account</option>
+                <option>E-Wallet</option>
+                <option>Kartu Debit/Kredit</option>
+              </select>
+            </label>
+            <label>Pengiriman
+              <select id="coShipping">
+                <option value="reg">Reguler (2-4 hari) — Rp10.000</option>
+                <option value="fast">Express (1-2 hari) — Rp25.000</option>
+                <option value="pickup">Ambil di Toko — Rp0</option>
+              </select>
+            </label>
+            <div class="order-summary glass">
+              <div class="between"><span>Subtotal</span><b id="coSubtotal">Rp0</b></div>
+              <div class="between"><span>Diskon</span><b id="coDiscount">-</b></div>
+              <div class="between"><span>Ongkir</span><b id="coShippingCost">Rp10.000</b></div>
+              <div class="between total"><span>Total</span><b id="coTotal">Rp0</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn ghost" value="cancel">Batal</button>
+        <button class="btn primary" id="placeOrder" value="default">Buat Pesanan</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="quizModal" class="modal">
+    <form method="dialog" class="quiz-form">
+      <div class="modal-head">
+        <h3>Skin Quiz</h3>
+        <button class="btn icon only" id="closeQuiz" aria-label="Tutup"><span class="i i-close"></span></button>
+      </div>
+      <div class="modal-body">
+        <label>Tipe Kulit
+          <select id="qSkin">
+            <option>Normal</option>
+            <option>Kering</option>
+            <option>Minyak</option>
+            <option>Kombinasi</option>
+            <option>Sensitif</option>
+          </select>
+        </label>
+        <label>Goal Utama
+          <select id="qGoal">
+            <option>Glowing</option>
+            <option>Hydration</option>
+            <option>Acne-care</option>
+            <option>Brightening</option>
+            <option>Soothing</option>
+          </select>
+        </label>
+        <p class="tiny dim">Kami akan rekomendasikan 3 produk yang pas ✨</p>
+      </div>
+      <div class="modal-foot">
+        <button class="btn" value="cancel">Tutup</button>
+        <button class="btn primary" id="quizGo" value="default">Lihat Rekomendasi</button>
+      </div>
+    </form>
+  </dialog>
+
+  <a class="fab-chat" href="https://wa.me/6281234567890?text=Halo%20glowbyzsa%20👋%20aku%20mau%20tanya%20produk" target="_blank" aria-label="Chat WhatsApp glowbyzsa">💬</a>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
